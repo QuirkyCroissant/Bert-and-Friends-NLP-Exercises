@@ -10,6 +10,18 @@ The exercises were formerly carried out in **Google Colab** using mostly **PyTor
 
 ---
 
+## Contributors
+
+<a href="https://github.com/pst0808">
+  <img src="https://github.com/pst0808.png" width="60px" alt="@pst0808"/>
+</a>
+<a href="https://github.com/tichyd01">
+  <img src="https://github.com/tichyd01.png" width="60px" alt="@tichyd01"/>
+</a>
+<a href="https://github.com/YourGitHubUsername">
+  <img src="https://github.com/QuirkyCroissant.png" width="60px" alt="@QuirkyCroissant"/>
+</a>
+
 ## Contents
 
 - **[Exercise 1](exercises/ex01/)** – *Foundations & Training Loops*  
@@ -41,4 +53,4 @@ The exercises were formerly carried out in **Google Colab** using mostly **PyTor
   - Few-shot learning with in-context examples  
   - Analysing accuracy, failed samples & misclassifications  
 
----
+
