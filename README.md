@@ -51,6 +51,9 @@ The exercises were formerly carried out in **Google Colab** using mostly **PyTor
   - Prompt engineering (system prompt variations)  
   - Zero-shot classification & batch classification  
   - Few-shot learning with in-context examples  
-  - Analysing accuracy, failed samples & misclassifications  
+  - Analysing accuracy, failed samples & misclassifications
+
+
+test
 
 
