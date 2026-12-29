@@ -54,6 +54,4 @@ The exercises were formerly carried out in **Google Colab** using mostly **PyTor
   - Analysing accuracy, failed samples & misclassifications
 
 
-test
-
 
